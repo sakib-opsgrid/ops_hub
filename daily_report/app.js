@@ -807,10 +807,11 @@ function parseDLR(file,which){
     const statusEl=document.getElementById(`status-dlr${which}`);
     const sample=rows[0]||{};
     const bodyKey=findKey(sample,['message_body','messageBody','body','message_Body']);
-    if(!bodyKey){ statusEl.textContent='⚠ message_body column not found'; statusEl.className='upload-status error'; return; }
+    const msgKey=findKey(sample,['message']);   // newer ELK exports name the column "message"
+    if(!bodyKey && !msgKey){ statusEl.textContent='⚠ message_body or message column not found'; statusEl.className='upload-status error'; return; }
     dlrData[which]={};
     rows.forEach(r=>{
-      const body=r[bodyKey]||'';
+      const body=(bodyKey&&r[bodyKey])||(msgKey&&r[msgKey])||'';
       const match=body.match(/statusCode=(\d+)/);
       if(match){ const code=match[1]; dlrData[which][code]=(dlrData[which][code]||0)+1; }
     });

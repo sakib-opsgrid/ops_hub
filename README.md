@@ -65,7 +65,7 @@ ops_hub/
 | 3 | **MNP Status Report** | v1.6 | Parses raw Nagios output into a structured infrastructure dashboard. Critical items auto-sort to top. Exports WhatsApp-ready reports. |
 | 4 | **ANS Msg JSON** | v2.4 | Converts A2P Trans MNO or IPTSP raw ELK logs into ANS message request JSON. Syntax highlighting and clipboard copy. Works for both MNO and IPTSP indexes. |
 | 5 | **IP Whitelist Request** | v1.6.0 | Handles IP activation/deactivation workflows. Bulk geolocation via ipwho.is, screenshot capture, and auto-generated email and WhatsApp notifications. |
-| 6 | **A2P Support Resolver** | v1.7 | Matches client error codes and queries against an internal knowledge base. Generates AI-powered professional replies and email drafts. |
+| 6 | **A2P Support Resolver** | v1.7 | Matches client error codes and queries against an internal knowledge base. Generates AI-powered professional replies and email drafts. Also includes the **ANS Critical Alert Generator** tab — WhatsApp (external + internal) and email notifications for ANS HTTP-error incidents. |
 | 7 | **ANS Traffic Report** | v2.4 | Enter Kibana document counts to generate MNO and IPTSP CDR daily traffic reports in Google Sheets-ready format. |
 
 ---

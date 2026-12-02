@@ -422,14 +422,14 @@
   <div class="card">
     <div class="card-header"><span class="card-title">CSV Upload</span></div>
     <div class="card-body">
-      <div class="upload-cols">
+      <div class="upload-cols dlr-upload-cols">
         <div>
           <div class="upload-tag">MNO</div>
           <div class="upload-zone" id="zone-dlrmno">
             <input type="file" accept=".csv" onchange="parseDLR(this.files[0],'mno')">
             <div class="upload-zone__inner">
               <div class="upload-icon">📂</div>
-              <div class="upload-label">Drop <strong>MNO DLR CSV</strong> or click — requires <code>message_body</code></div>
+              <div class="upload-label">Drop <strong>MNO DLR CSV</strong> or click<span class="dlr-req">requires <code>message_body</code> or <code>message</code></span></div>
               <div class="upload-status" id="status-dlrmno"></div>
             </div>
           </div>
@@ -440,7 +440,7 @@
             <input type="file" accept=".csv" onchange="parseDLR(this.files[0],'iptsp')">
             <div class="upload-zone__inner">
               <div class="upload-icon">📂</div>
-              <div class="upload-label">Drop <strong>IPTSP DLR CSV</strong> or click — requires <code>message_body</code></div>
+              <div class="upload-label">Drop <strong>IPTSP DLR CSV</strong> or click<span class="dlr-req">requires <code>message_body</code> or <code>message</code></span></div>
               <div class="upload-status" id="status-dlriptsp"></div>
             </div>
           </div>

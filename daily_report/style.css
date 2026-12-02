@@ -915,3 +915,15 @@ code {
 
 /* OpsHub — header hidden when inside hub iframe */
 .hub-hidden { display: none !important; height: 0 !important; overflow: hidden !important; }
+
+/* ── DLR upload dropzones: MNO and IPTSP are always identical (width, height, padding, border, centring) ── */
+.dlr-upload-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+.dlr-upload-cols > div { display: flex; flex-direction: column; min-width: 0; }
+.dlr-upload-cols .upload-zone { flex: 1; display: flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 9.5rem; }
+.dlr-upload-cols .upload-zone__inner { width: 100%; box-sizing: border-box; justify-content: center; }
+.dlr-upload-cols .upload-label { text-align: center; }
+.dlr-upload-cols .dlr-req { display: block; margin-top: 0.3rem; white-space: nowrap; }
+.dlr-upload-cols .dlr-req code { white-space: nowrap; }
+.dlr-upload-cols .upload-status { min-height: 1.1em; }
+@media (max-width: 640px) { .dlr-upload-cols { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .dlr-upload-cols .dlr-req { white-space: normal; } }
